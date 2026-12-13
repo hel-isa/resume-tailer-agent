@@ -40,4 +40,4 @@ See `SECURITY.md` for how to report a vulnerability privately instead of via a p
 
 ## Pull requests
 
-Open a PR against `master` with a clear description of the change and why. Small, focused PRs are easier to review than large ones.
+Open a PR against `main` with a clear description of the change and why. Small, focused PRs are easier to review than large ones.
