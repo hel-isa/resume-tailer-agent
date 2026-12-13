@@ -41,7 +41,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   python-sast:
-    name: Python SAST (bandit)
+    name: Bandit Security Scan
     runs-on: ubuntu-latest
     permissions:
       contents: read
