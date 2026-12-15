@@ -3,6 +3,8 @@ version: 2
 updates:
   # Python dependencies (WeasyPrint and anything added to requirements.txt)
   - package-ecosystem: "pip"
+    cooldown:
+      default-days: 7
     directory: "/"
     schedule:
       interval: "weekly"
@@ -15,6 +17,8 @@ updates:
 
   # GitHub Actions used in workflows (keeps the CodeQL/security actions current)
   - package-ecosystem: "github-actions"
+    cooldown:
+      default-days: 7
     directory: "/"
     schedule:
       interval: "weekly"
